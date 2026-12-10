@@ -1,0 +1,7 @@
+# For smaller installs on CPU-only machines you can add:  --extra-index-url https://download.pytorch.org/whl/cpu
+streamlit>=1.50
+torch>=2.2
+numpy>=1.26
+pandas>=2.2
+plotly>=5.20
+requests>=2.31
